@@ -44,23 +44,6 @@ Tenho experiência em:
 
 ---
 
-## 📂 Projetos
-
-### 🔹 Projeto 1 — Nome do Projeto
-- **Descrição:** Breve descrição do projeto, tecnologias utilizadas e sua contribuição.
-- **Tecnologias:** Java • Spring Boot • MySQL  
-- 🔗 Demo: (adicione o link)  
-- 💻 Código: (adicione o link)
-
----
-
-### 🔹 Projeto 2 — Nome do Projeto
-- **Descrição:** Breve descrição do projeto, tecnologias utilizadas e sua contribuição.
-- **Tecnologias:** React • Tailwind • API  
-- 🔗 Demo: (adicione o link)  
-- 💻 Código: (adicione o link)
-
----
 
 ## 📞 Contato
 
